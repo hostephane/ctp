@@ -1,4 +1,0 @@
-6. When is an export anonymous enough to leave ShopFast?
-Remove direct identifiers (or use a secret-keyed HMAC) and generalise quasi-identifiers until every group has at least k >= 5–10 rows, suppressing smaller groups.
-Exclude raw free text and fine-grained transaction details that could allow linkage with outside data.
-It is truly anonymous only when re-identifying a person is reasonably impossible in practice.

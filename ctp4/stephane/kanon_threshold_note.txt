@@ -1,0 +1,3 @@
+An export is sufficiently anonymous when direct identifiers are removed or keyed-HMAC pseudonymised and quasi-identifiers satisfy a minimum k-anonymity threshold (for example k >= 5) with low re-identification risk.
+Coarse generalisation (such as country, age decade, and loyalty tier) combined with suppressing small equivalence classes (k < 5) prevents singling out individuals in small groups.
+Even after k-anonymity and suppression, exports must still be checked against linkage attacks, homogeneity/skewness risks, and access restrictions before release.

@@ -1,0 +1,3 @@
+Checked 20 Presidio detections on support tickets: true positives accurately captured direct PII (emails, phone numbers, addresses, names, dates), while false positives mainly came from non-PII identifiers or dates misclassified as DATE_TIME.
+Tuning entity thresholds and removing noisy DATE_TIME matches on order/ticket numbers improved precision without losing critical contact/identity redaction.
+Remaining edge cases in free-text messages and agent notes are handled via targeted rules and manual review before external sharing.
