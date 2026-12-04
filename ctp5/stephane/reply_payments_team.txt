@@ -1,0 +1,5 @@
+Removing `amount` is a breaking change (2.0.0) that will break downstream consumers (fct_orders and Finance).
+To ship cents safely, add `amount_cents` as a new optional field in a minor release (1.1.0) while keeping `amount` in euros.
+Publish a deprecation notice for `amount` with a clear migration deadline (e.g., 2026-12-18) so consumers can update their queries.
+Once consumers have migrated and validated the new field, mark `amount` as deprecated before removing it.
+Only remove `amount` in a major version (2.0.0) after the agreed migration date has passed.
